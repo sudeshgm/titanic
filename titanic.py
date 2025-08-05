@@ -68,7 +68,7 @@ def getx_y(data,scaler,encoder,fit,shuffle=False):
     return X,y
 
 def get_nn_model(n_feat):
-    model = Sequential(Linear(n_feat,32),ReLU(),Linear(32,1))
+    model = Sequential(Linear(n_feat,16),ReLU(),Linear(16,32),ReLU(),Linear(32,16),ReLU(),Linear(16,1))
     return model
 
 
